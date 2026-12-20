@@ -16,7 +16,7 @@
     document.head.appendChild(stylesheet);
   });
 
-  const preferredName = 'Dr Amar Banerjee';
+  const preferredName = 'Dr Amarr Banerjee';
   const legacyName = 'Dr. Amar Banerjee';
   const replaceLegacyName = value => typeof value === 'string' ? value.split(legacyName).join(preferredName) : value;
 

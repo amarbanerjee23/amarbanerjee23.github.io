@@ -14,7 +14,7 @@
   const isGallery = pageName === 'facilitation-gallery.html';
   const isResearch = pageName === 'research-ip.html';
 
-  const preferredName = 'Dr Amar Banerjee';
+  const preferredName = 'Dr Amarr Banerjee';
   document.querySelectorAll('.brand strong').forEach(node => { node.textContent = preferredName; });
   document.querySelectorAll('.brand small').forEach(node => { node.textContent = 'Innovation · Research · Future Readiness'; });
 
@@ -111,7 +111,7 @@
               <div class="tc-evidence-copy"><small>Academic dialogue</small><h3>AI and education conversation</h3><p>A public discussion connecting emerging technology with education, readiness and the changing expectations around learners.</p><b>View evidence →</b></div>
             </a>
             <a class="tc-evidence-card" href="facilitation-gallery.html#ieee-mentoring">
-              <div class="tc-evidence-media"><img src="/assets/media/portraits/headshot.png" alt="Dr Amar Banerjee" loading="lazy"></div>
+              <div class="tc-evidence-media"><img src="/assets/media/portraits/headshot.png" alt="Dr Amarr Banerjee" loading="lazy"></div>
               <div class="tc-evidence-copy"><small>Student mentoring</small><h3>Scientific mindset and career thinking</h3><p>Mentoring students to connect curiosity, evidence, research thinking and professional direction rather than chasing credentials alone.</p><b>View evidence →</b></div>
             </a>
           </div>

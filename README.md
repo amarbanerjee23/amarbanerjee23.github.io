@@ -1,6 +1,6 @@
-# Dr. Amar Banerjee | Professional Website
+# Dr. Amarr Banerjee | Professional Website
 
-Responsive executive portfolio website for Dr. Amar Banerjee, focused on technology strategy, AI innovation, data governance, digital engineering, research leadership and responsible AI.
+Responsive executive portfolio website for Dr. Amarr Banerjee, focused on technology strategy, AI innovation, data governance, digital engineering, research leadership and responsible AI.
 
 ## Features
 
